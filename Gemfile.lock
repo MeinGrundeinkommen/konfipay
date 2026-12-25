@@ -54,7 +54,7 @@ GEM
     ibandit (1.37.0)
       i18n
     io-console (0.9.5)
-    json (3.2.0)
+    json (3.3.0)
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     llhttp (0.6.3)
@@ -191,7 +191,7 @@ CHECKSUMS
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
   ibandit (1.37.0) sha256=77b673b1de37f7c688cc0e2a618d21737ab5f01d9f08b62a81217f35e4588570
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
-  json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
+  json (3.3.0) sha256=94cf56d788d6c3f7728e8e8d8d1a33f6423f8497a65239c0710dd6a3320f4a0a
   konfipay (1.13.0)
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
